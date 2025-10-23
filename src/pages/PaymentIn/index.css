@@ -1,0 +1,343 @@
+.purchase-card {
+    padding: 12px;
+    cursor: pointer;
+    background-color: #ffffff;
+
+    &:hover {
+        border: 1px solid blueviolet;
+        box-shadow: 3px 3px 5px 0px #e9e9e9;
+
+    }
+}
+
+.payment-in-home-card-mobile-device {
+    height: 350px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+.payment-in-home-card-extra-infinite-device {
+    height: 860px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.purchase-select-card {
+    background-color: #efefef;
+    border: 1px solid blueviolet;
+}
+
+/* Add purchase */
+
+.add-payment-in-main {
+    height: 425px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-payment-in-main-large-device {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.add-payment-in-main-extra-infinite-large-device {
+    height: 850px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+.add-payment-in-main-extra-extra-large-device {
+    height: 750px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+.add-payment-in-main-extra-large-device {
+    height: 630px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.add-payment-in-preview {
+    height: 378px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+    padding-bottom: 50px;
+}
+
+.add-payment-in-preview-large-device {
+    height: 580px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    padding-bottom: 50px;
+}
+
+.antd.table-footer {
+    background: #dddddd6e;
+}
+
+.add-payment-in-preview-extra-large-device {
+    height: 625px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    padding-bottom: 50px;
+}
+
+.add-create-item-main {
+    height: 300px;
+    /* scroll-behavior: auto; */
+    /* scrollbar-color: #9e9e9e #18151528; */
+    /* scrollbar-width: thin; */
+    /* overflow-y: scroll; */
+    /* overflow-x: scroll; */
+    width: 100%;
+    /* overflow: hidden; */
+    /* scrollbar-gutter: initial; */
+
+    /* margin-bottom: 180px; */
+}
+
+.add-create-item-table {
+    /* height: 300px; */
+    /* scroll-behavior: auto; */
+    /* scrollbar-color: #9e9e9e #18151528; */
+    /* scrollbar-width: thin; */
+    /* overflow-y: scroll; */
+    /* overflow-x: scroll; */
+    width: 100%;
+    /* overflow: hidden; */
+    /* scrollbar-gutter: initial; */
+
+    /* margin-bottom: 180px; */
+}
+
+
+@media screen and (max-width: 995px) {
+
+    .add-create-item-table {
+        /* height: 300px; */
+        scroll-behavior: auto;
+        scrollbar-color: #9e9e9e #18151528;
+        scrollbar-width: thin;
+        /* overflow-y: scroll; */
+        overflow-x: scroll;
+        width: 100%;
+        /* overflow: hidden; */
+        scrollbar-gutter: initial;
+
+        /* margin-bottom: 180px; */
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .add-create-item-main {
+        height: 300px;
+        scroll-behavior: auto;
+        scrollbar-color: #9e9e9e #18151528;
+        scrollbar-width: thin;
+        /* overflow-y: scroll; */
+        overflow-x: scroll;
+        width: 100%;
+        /* overflow: hidden; */
+        scrollbar-gutter: initial;
+
+        /* margin-bottom: 180px; */
+    }
+
+    .add-create-item-table {
+        /* height: 300px; */
+        scroll-behavior: auto;
+        scrollbar-color: #9e9e9e #18151528;
+        scrollbar-width: thin;
+        /* overflow-y: scroll; */
+        overflow-x: scroll;
+        width: 100%;
+        /* overflow: hidden; */
+        scrollbar-gutter: initial;
+
+        /* margin-bottom: 180px; */
+    }
+
+}
+
+.add-purchase-card {
+    /* height: 470px; */
+    border-radius: 4px;
+    border: 1px solid #eeecec;
+    /* box-shadow: 1px 0px 1px 0px #f1f1f1; */
+}
+
+span.ant-input-affix-wrapper.css-dev-only-do-not-override-98ntnt.ant-input-outlined {
+    height: 40px;
+}
+
+.balance {
+    padding: 4px;
+    line-height: 60px;
+}
+
+.purchase-label {
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.input-payment-in-label {
+    display: flex;
+    color: #084d7b;
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.input-payment-in-selected-label {
+    font-family: Poppins;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #9e9e9e;
+    font-weight: 600;
+}
+
+.total-divider {
+    border-width: 1.5px;
+    height: 40px;
+    margin-top: -8px;
+    margin-bottom: -10px;
+}
+
+.input-required-label {
+    display: flex;
+    color: #084d7b;
+    font-family: Poppins;
+    font-size: 12px;
+    margin-bottom: -10px;
+}
+
+.ant-collapse-content-box {
+    background-color: #efefef;
+}
+
+/* purchase party modal */
+
+.purchase-party-card {
+    box-shadow: 1px 2px 4px 1px lightgray;
+    /* padding: 2px 4px; */
+    margin-left: -25px;
+    height: 100%;
+    margin-top: -25px;
+    z-index: 100;
+    opacity: 1;
+    border-radius: 4px;
+    /* width: 70%; */
+}
+
+.table-purchase-serial {
+    border-collapse: collapse;
+    width: 100%;
+    /* height: 250px; */
+    overflow-x: auto;
+    overflow-y: auto;
+    overflow: scroll;
+}
+
+.table-purchase-head {
+    padding: 8px;
+    /* border-collapse: collapse; */
+    text-align: left;
+    border-bottom: 2px solid #e7e7e7;
+    border-radius: 4px;
+    border-right: none;
+    font-size: 14px;
+    font-weight: 550;
+    font-family: Poppins;
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.table-purchase-row {
+    padding: 10px;
+    text-align: left;
+    /* border-collapse: collapse; */
+    border-bottom: 2px solid #e7e7e7;
+    border-radius: 4px;
+    font-size: 12px;
+    border-right: none;
+    font-family: Poppins;
+
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.table-purchase-data {
+    padding: 10px;
+    text-align: left;
+    /* border-collapse: collapse; */
+    font-size: 12px;
+    font-family: Poppins;
+
+    /* border-bottom: 2px solid #e7e7e7; */
+    border-radius: 4px;
+    /* border-right: 1px solid #DDD; */
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.table-purchase-row:hover {
+    background-color: #f5f5f5;
+}

@@ -1,0 +1,295 @@
+.items-main-card {
+    height: 450px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.item-import-main-card {
+    height: 450px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    /* overflow-y: auto; */
+    width: 100%;
+    padding: 0;
+    scrollbar-gutter: initial;
+}
+
+.item-import-main-card-medium-device {
+    height: 78vh;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    /* overflow-y: auto; */
+    width: 100%;
+    padding: 0;
+    scrollbar-gutter: initial;
+}
+
+.item-import-main-card-large-device {
+    height: 65vh;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    /* overflow-y: auto; */
+    width: 100%;
+    padding: 0;
+    scrollbar-gutter: initial;
+}
+
+.item-import-main-card-extra-large-device {
+    height: 65vh;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    /* overflow-y: auto; */
+    width: 100%;
+    padding: 0;
+    scrollbar-gutter: initial;
+}
+
+.items-basic-details-card {
+    height: 380px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+.items-stock-details-card {
+    height: 390px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.items-home-main-card {
+    height: 450px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.items-home-tab-device-main-card {
+    height: 500px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.items-home-medium-device-main-card {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.items-home-large-device-main-card {
+    height: 630px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.items-home-extra-large-device-main-card {
+    height: 754px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.items-home-extra-infinite-large-device-main-card {
+    height: 852px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+
+.header-items-table {
+    font-family: Poppins;
+    font-size: 13px;
+    color: #595959;
+}
+
+.header-items-datatable-data {
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.items-stocks-menu-main-card {
+    height: 74vh;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    padding-right: 6px;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 150px;
+}
+
+/* .items-stock-details-main-card {
+    height: 300px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+} */
+
+.items-card {
+    padding: 8px;
+    cursor: pointer;
+    background-color: #ffffff;
+
+    &:hover {
+        border: 1px solid blueviolet;
+        box-shadow: 3px 3px 5px 0px #e9e9e9;
+
+    }
+}
+
+span.ant-input-affix-wrapper.css-dev-only-do-not-override-98ntnt.ant-input-outlined {
+    height: 45px;
+    /* padding: 5px; */
+}
+
+.item-stock {
+    padding: 5px;
+    line-height: 70px;
+}
+
+.items-select-card {
+    background-color: #efefef;
+    border: 1px solid blueviolet;
+}
+
+/* Add parties */
+
+.add-items-main {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+span.ant-input-affix-wrapper.css-dev-only-do-not-override-98ntnt.ant-input-outlined {
+    height: 40px;
+}
+
+.balance {
+    padding: 4px;
+    line-height: 60px;
+}
+
+.input-label {
+    display: flex;
+    color: #084d7b;
+
+}
+
+.input-required-label {
+    display: flex;
+    color: #084d7b;
+    margin-bottom: -10px;
+}
+
+.ant-collapse-content-box {
+    background-color: #efefef;
+}
+
+.table-serial {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table-head {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #DDD;
+    border-radius: 4px;
+    border-right: 1px solid #DDD;
+    border-top: 1px solid #DDD;
+    border-left: 1px solid #DDD;
+}
+
+.items-label {
+    font-family: Poppins;
+    font-size: 12px;
+    font-weight: 590;
+    color: #021c2efd;
+}
+
+.table-data {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #DDD;
+    border-radius: 4px;
+    border-right: 1px solid #DDD;
+    border-top: 1px solid #DDD;
+    border-left: 1px solid #DDD;
+}
+
+.table-row:hover {
+    background-color: #D6EEEE;
+}
+
+.items-selection-data {
+    box-shadow: 0px 2px 0px 1px #dfdfdf;
+}

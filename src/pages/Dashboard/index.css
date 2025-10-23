@@ -1,0 +1,104 @@
+.dashboard-card {
+    padding: 12px;
+    cursor: pointer;
+    background-color: #ffffff;
+    box-shadow: 1px 1px 1px 0px lightgray;
+    border-radius: 6px;
+    &:hover {
+        border: 1px solid blueviolet;
+        box-shadow: 3px 3px 5px 0px #e9e9e9;
+
+    }
+}
+
+.dashboard-label {
+    font-family: Poppins;
+    font-size: 13px;
+}
+
+/* .custom-header-table .ant-table-thead>tr>th {
+    background-color: #f0f0f0 !important;
+    color: #000 !important;
+} */
+
+.custom-header-table .ant-table-thead > tr > th {
+  border-right: 1px solid #e2e2e2 !important; /* your desired color & width */
+  background-color: #f1f1f1; /* optional header background */
+  /* background-color: #f0efef;  */
+}
+
+/* Remove the right border from the last header cell */
+.custom-header-table .ant-table-thead > tr > th:last-child {
+  border-right: none !important;
+}
+
+.dashboard-main-card {
+    height: 431px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+}
+
+.dashboard-main-card-medium-device {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+}
+
+.dashboard-main-card-large-device {
+    height: 625px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 60px;
+}
+
+.dashboard-main-card-extra-large-device {
+    height: 683px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+}
+
+.dashboard-main-card-extra-extra-large-device {
+    height: 720px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+}
+
+.dashboard-main-card-extra-infinite-large-device {
+    height: 760px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+}

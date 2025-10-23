@@ -1,0 +1,175 @@
+.vendor-card {
+    padding: 12px;
+    cursor: pointer;
+    background-color: #ffffff;
+
+    &:hover {
+        border: 1px solid blueviolet;
+        box-shadow: 3px 3px 5px 0px #e9e9e9;
+
+    }
+}
+
+.vendor-select-card {
+    background-color: #efefef;
+    border: 1px solid blueviolet;
+}
+
+/* Add vendor */
+.vendor-menu-main-card {
+    height: 432px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.vendor-home-main-card {
+    height: 457px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.vendor-home-tab-device-main-card {
+    height: 500px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.vendor-home-medium-device-main-card {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.vendor-column-header {
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.vendor-home-large-device-main-card {
+    height: 630px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.vendor-home-extra-large-device-main-card {
+    height: 754px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.vendor-home-extra-infinite-large-device-main-card {
+    height: 852px;
+    scroll-behavior: auto;
+    scrollbar-color: #cccccc #bfbfbf28;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.add-vendor-main {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+.add-vendor-main-large-device {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.add-vendor-main-extra-large-device {
+    height: 620px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+span.ant-input-affix-wrapper.css-dev-only-do-not-override-98ntnt.ant-input-outlined {
+    height: 40px;
+}
+
+.balance {
+    padding: 5px;
+    line-height: 60px;
+}
+
+.input-label {
+    display: flex;
+    color: #084d7b;
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.vendor-input-label {
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.input-required-label {
+    display: flex;
+    color: #084d7b;
+    font-family: Poppins;
+    font-size: 12px;
+    margin-bottom: -10px;
+}
+
+.ant-collapse-content-box {
+    background-color: #efefef;
+}

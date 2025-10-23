@@ -1,0 +1,390 @@
+.register-main {
+    /* display: grid; */
+    /* text-align: center; */
+    /* align-self: center; */
+    background-color: white;
+    width: 100%;
+    height: 100vh;
+
+    /* background-image: url(../../assets/images/logo-2.jpg); */
+
+}
+.register-main-form {
+    background-color: white;
+    padding: 26px;
+    /* width: 390px; */
+    /* display: flex; */
+    /* justify-items: center; */
+    border-radius: 4px;
+    /* align-self: center; */
+    margin-left: 22%;
+    width: 100%;
+    /* height: 100%; */
+    /* margin-top: 8%; */
+    scroll-behavior: auto;
+
+}
+.register-form {
+    background-color: white;
+    padding: 26px;
+    /* width: 390px; */
+    /* display: flex; */
+    /* justify-items: center; */
+    border-radius: 4px;
+    /* align-self: center; */
+    /* margin-left: 22%; */
+    width: 100%;
+    /* height: 100%; */
+    /* margin-top: 8%; */
+    scroll-behavior: auto;
+
+}
+
+.user-1 {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    /* width: 100%; */
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+.user-1-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-1-invoices-home-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-1-invoices-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-1-invoices-tab-device-main {
+    height: 395px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-1-invoices-large-tab-device-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-1-invoices-main-large-device {
+    height: 550px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 50px;
+}
+
+.user-1-invoices-main-extra-large-device {
+    height: 630px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 50px;
+}
+
+.user-1-invoices-main-extra-extra-large-device {
+    height: 690px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-1-invoices-main-extra-extra-large-based-device {
+    height: 760px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-1-invoices-main-infinite-extra-large-device {
+    height: 830px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 20px;
+}
+
+.user-2 {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    /* width: 100%; */
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.user-2-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-2-invoices-home-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-2-invoices-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-2-invoices-tab-device-main {
+    height: 395px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-2-invoices-large-tab-device-main {
+    height: 420px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-2-invoices-main-large-device {
+    height: 550px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-2-invoices-main-extra-large-device {
+    height: 630px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-2-invoices-main-extra-extra-large-device {
+    height: 690px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-2-invoices-main-extra-extra-large-based-device {
+    height: 760px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 80px;
+}
+
+.user-2-invoices-main-infinite-extra-large-device {
+    height: 830px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.user-3 {
+    height: 400px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: scroll;
+    /* width: 100%; */
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.user-details {
+    background-color: rgb(255, 255, 255);
+    padding: 3px 30px;
+    height: 100vh;
+    /* display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+
+.user-details-header {
+    position: fixed;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+
+    /* margin-left: -50px; */
+    z-index: 100;
+    scroll-behavior: smooth;
+    background-color: white;
+    /* box-shadow: 1px 1px 3px 1px rgb(241, 241, 241); */
+    /* box-shadow: 1px 1px 1px 1px rgb(252, 249, 249); */
+}
+
+.user-footer {
+    position: fixed;
+    width: 50%;
+    align-self: center;
+    bottom: 0;
+    background-color: white;
+    box-shadow: 1px 1px 1px -1px rgb(238, 236, 236);
+    z-index: 10;
+}
+
+/* gst registers */
+.gst-register-card {
+    cursor: pointer;
+    width: 48%;
+    margin-right: 10px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    padding: 8px;
+
+    /* &:hover {
+        background-color: #eeeeee;
+    } */
+}
+
+.billing-types {
+    cursor: pointer;
+    width: 100%;
+    /* margin-right: 10px; */
+    /* display: flex; */
+    /* justify-content: space-between; */
+    margin-top: 16px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    padding: 8px;
+    /* border-bottom: 1px solid lightgray; */
+
+    /* &:hover {
+        background-color: #eeeeee;
+     } */
+}
+
+.instructions {
+    /* border-right: 2px solid #d9d9d9; */
+    padding-right: 10px;
+}

@@ -1,0 +1,924 @@
+.transaction-cash-bank-card-mobile-main {
+    height: 360px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.transaction-cash-bank-card {
+    height: 360px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 100px;
+}
+
+.header-sales-invoice {
+    font-family: Poppins;
+    font-size: 13px;
+}
+
+.header-purchase-invoice {
+    font-family: Poppins;
+    font-size: 13px;
+}
+
+.table-activities-purchase-total-head {
+    padding: 8px;
+    text-align: center;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    font-size: 14px;
+    font-weight: 550;
+}
+
+.table-sales-invoice-print-main-head {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid black;
+    font-size: 14px;
+    font-weight: 550;
+    font-family: Poppins;
+}
+
+.table-sales-invoice-print-data {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid black;
+    font-size: 12px;
+    font-weight: 550;
+    font-family: Poppins;
+}
+
+.transaction-cash-bank-card-small {
+    height: 450px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.transaction-cash-bank-card-medium {
+    height: 500px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.transaction-cash-bank-card-large-device {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.transaction-cash-bank-card-extra-large-device {
+    height: 680px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.transaction-cash-bank-card-extra-extra-large-device {
+    height: 715px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.transaction-cash-bank-card-extra-infinite-device {
+    height: 860px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.cash-bank-details-card-mobile {
+    height: 451px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.bank-account-details-card {
+    height: 180px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.bank-account-details-card-small {
+    height: 180px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.bank-account-details-card-medium {
+    height: 230px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+
+.bank-account-details-card-large-device {
+    height: 300px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.bank-account-details-card-extra-large-device {
+    height: 405px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.bank-account-details-card-extra-extra-large-device {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.bank-account-details-card-extra-infinite-device {
+    height: 550px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.items-card {
+    padding: 12px;
+    cursor: pointer;
+    background-color: #ffffff;
+
+    &:hover {
+        border: 1px solid blueviolet;
+        box-shadow: 3px 3px 5px 0px #e9e9e9;
+
+    }
+}
+
+/* transation table */
+
+/* .table-cash-bank {
+    height: 400px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    overflow-x: scroll;
+    width: 100%;
+    scrollbar-gutter: initial;
+} */
+
+.table-cash-bank-data {
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.table-cash-bank-data-amount {
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.table-cash-bank-head {
+    padding: 8px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 550;
+    font-family: Poppins;
+}
+
+.table-cash-bank-head-main {
+    padding: 8px;
+    text-align: left;
+    background-color: #e7e7e7;
+    border-radius: 0px;
+    font-size: 12px;
+    font-family: Poppins;
+}
+
+.table-cash-bank-main {
+    border-collapse: collapse;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+    overflow: scroll;
+}
+
+.table-cash-bank-label {
+    font-family: Poppins;
+}
+
+.table-cash-bank-row {
+    padding: 10px;
+    text-align: left;
+    /* border-collapse: collapse; */
+    border-bottom: 2px solid #e7e7e7;
+    border-radius: 4px;
+    font-size: 12px;
+    border-right: none;
+    /* font-family: Poppins; */
+
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.cash-label {
+    font-family: Poppins;
+    font-size: 12px;
+    font-weight: 590;
+    color: #021c2efd;
+}
+
+.expense-transaction-table {
+    font-family: Poppins;
+}
+
+span.ant-input-affix-wrapper.css-dev-only-do-not-override-98ntnt.ant-input-outlined {
+    height: 45px;
+    /* padding: 5px; */
+}
+
+.expense-label {
+    font-family: Poppins;
+    font-size: 12px;
+}
+
+.item-stock {
+    padding: 5px;
+    line-height: 70px;
+}
+
+.items-select-card {
+    background-color: #efefef;
+    border: 1px solid blueviolet;
+}
+
+/* Add parties */
+
+.add-create-item-expense-main {
+    height: 300px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+}
+
+.ant-input-affix-wrapper {
+    min-height: 40px;
+}
+
+
+
+.add-expenses-mobile-main {
+    height: 285px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-mobile-main-medium-device {
+    height: 350px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-mobile-main-large-device {
+    height: 500px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+
+    /* margin-bottom: 100px; */
+}
+
+.filter-span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: white;
+    position: relative;
+}
+
+.add-expenses-mobile-main-extra-large-device {
+    height: 580px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-mobile-main-extra-extra-large-device {
+    height: 600px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-mobile-main-tab-device {
+    height: 450px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-mobile {
+    height: 412px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.expenses-home-card-small {
+    height: 64vh;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-small {
+    height: 320px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-small-with-gst {
+    height: 340px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.expenses-home-card-medium {
+    height: 500px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-medium {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* overflow: hidden; */
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-medium-device-without-gst {
+    height: 500px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    overflow-x: hidden;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-medium-without-gst-not-selected-item {
+    height: 570px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: hidden;
+    width: 100%;
+    scrollbar-gutter: initial;
+    overflow-x: hidden;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-medium-without-gst {
+    height: 550px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    scrollbar-gutter: initial;
+    overflow-x: hidden;
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-medium-gst {
+    height: 560px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    scrollbar-gutter: initial;
+    /* overflow: hidden; */
+    /* margin-bottom: 100px; */
+}
+
+.add-expenses-main-card-extra-extra-large-device-without-gst {
+    height: 820px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-item-selected-infinite-array-large-device-gst {
+    height: 835px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+}
+
+.add-expenses-main-card-item-not-selected-infinite-large-device-gst {
+    height: 865px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: hidden;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+}
+
+.add-expenses-main-card-item-selected-infinite-large-device-gst {
+    height: 910px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-item-selected-infinite-extra-large-device-gst {
+    height: 940px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-item-not-selected-extra-extra-large-device-gst {
+    height: 842px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: hidden;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-extra-extra-large-device-gst {
+    height: 780px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-extra-large-device-without-gst {
+    height: 680px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: hidden;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-extra-large-device-gst {
+    height: 660px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-large-device {
+    height: 450px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.expenses-home-card-large-device {
+    height: 585px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.add-expenses-main-card-extra-large-device-with-gst {
+    height: 410px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.add-expenses-main-card-extra-extra-large-device-with-gst {
+    height: 470px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.add-expenses-main-card-extra-infinite-device-with-gst {
+    height: 530px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.add-expenses-main-card-extra-large-device {
+    height: 490px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 180px; */
+}
+
+.expenses-home-card-extra-large-device {
+    height: 680px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 180px;
+}
+
+.add-expenses-main-card-extra-extra-large-device {
+    height: 505px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.expenses-home-card-extra-extra-large-device {
+    height: 715px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.add-expenses-main-card-extra-infinite-device {
+    height: 530px;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    /* margin-bottom: 50px; */
+}
+
+.expenses-home-card-extra-infinite-device {
+    height: 60vh;
+    scroll-behavior: auto;
+    scrollbar-color: #9e9e9e #18151528;
+    scrollbar-width: thin;
+    overflow-y: auto;
+    /* overflow-y: auto; */
+    width: 100%;
+    /* overflow: hidden; */
+    scrollbar-gutter: initial;
+    margin-bottom: 20px;
+}
+
+/* .add-expenses-main::-webkit-scrollbar {
+    width: 12px;
+}
+
+.add-expenses-main::-webkit-scrollbar-track {
+    background: orange;
+}
+
+.add-expenses-main::-webkit-scrollbar-thumb {
+    background-color: blue;
+    border-radius: 20px;
+    border: 3px solid orange;
+} */
+
+.total-expense-divider {
+    /* border-width: 1.5px; */
+    height: 50px;
+    margin-top: -4px;
+    margin-bottom: -10px;
+}
+
+.total-expense-party-divider {
+    /* height: 40px; */
+    margin-top: -8px;
+    margin-bottom: -10px;
+}
+
+span.ant-input-affix-wrapper.css-dev-only-do-not-override-98ntnt.ant-input-outlined {
+    height: 40px;
+}
+
+.balance {
+    padding: 4px;
+    line-height: 60px;
+}
+
+.input-label {
+    display: flex;
+    color: #084d7b;
+
+}
+
+.input-required-label {
+    display: flex;
+    color: #084d7b;
+    margin-bottom: -10px;
+}
+
+.ant-collapse-content-box {
+    background-color: #efefef;
+}
+
+.table-expense-serial {
+    border-collapse: collapse;
+    width: 100%;
+    /* height: 250px; */
+    overflow-x: auto;
+    overflow-y: auto;
+    overflow: scroll;
+}
+
+.add-create-expense-main {
+    width: 100%;
+}
+
+.table-expense-head {
+    padding: 8px;
+    /* border-collapse: collapse; */
+    text-align: left;
+    background-color: #f5f5f5;
+    border-top: 1px solid #e7e7e7;
+    border-bottom: 1px solid #e7e7e7;
+    border-radius: 4px;
+    border-right: none;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: Poppins;
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.table-expense-row {
+    padding: 10px;
+    text-align: left;
+    /* border-collapse: collapse; */
+    border-bottom: 2px solid #e7e7e7;
+    border-radius: 4px;
+    font-size: 12px;
+    border-right: none;
+    font-family: Poppins;
+
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.table-expense-data {
+    padding: 10px;
+    text-align: left;
+    /* border-collapse: collapse; */
+    font-size: 12px;
+    font-family: Poppins;
+
+    /* border-bottom: 2px solid #e7e7e7; */
+    border-radius: 4px;
+    /* border-right: 1px solid #DDD; */
+    /* border-top: 1px solid #DDD; */
+    /* border-left: 1px solid #DDD; */
+}
+
+.table-expense-row:hover {
+    background-color: #f5f5f5;
+}
